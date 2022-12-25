@@ -1,4 +1,3 @@
- # Morphological Chart
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 |----------|--------------|---------|---------|---------|--------|
 1 | DETECTING WIRE BEFORE CUTIING | ![Infrared Sensor](https://img3.exportersindia.com/product_images/bc-full/2021/11/8630317/ir-sensor-1637320016-6085092.png)Infrared Sensor| ![photoelectric sensor](http://cdn.shopify.com/s/files/1/0387/8082/9836/products/PhotoelectricSensor.jpg?v=1637765769)Photoelectric sensor |![laser sensor](https://m.media-amazon.com/images/I/61BWC2UJ3DL._SL1500_.jpg) Laser sensor |![motion sensor](https://www.flyrobo.in/image/cache/catalog/pir-motion-detector-sensor-module/pir-sensor-3-500x500.jpg) Motion Detector
